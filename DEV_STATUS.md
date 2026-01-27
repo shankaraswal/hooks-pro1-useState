@@ -2,7 +2,7 @@
 
 ## 🚀 Project Overview
 
-**React-State-Evolution** is a specialized React laboratory designed to demonstrate the evolution of state management in modern web development. This proof-of-concept (POC) provides a comprehensive comparison between traditional Class-based components and modern Functional components using React Hooks. The project serves as an educational resource and practical reference for developers transitioning to modern React patterns or seeking to understand the fundamental differences in state management approaches.
+**ReactHooks-Lab** is a specialized React laboratory designed to demonstrate the evolution of state management in modern web development. This proof-of-concept (POC) provides a comprehensive comparison between traditional Class-based components and modern Functional components using React Hooks. The project serves as an educational resource and practical reference for developers transitioning to modern React patterns or seeking to understand the fundamental differences in state management approaches.
 
 ### Project Goals
 - **Educational Resource**: Provide clear, side-by-side comparisons of React patterns

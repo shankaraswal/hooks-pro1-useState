@@ -10,7 +10,7 @@ function App() {
     <Router>
       <div className="App">
         <nav className="navbar">
-          <Link to="/" className="navbar-brand">React-State-Evolution</Link>
+          <Link to="/" className="navbar-brand">ReactHooks-Lab</Link>
           <div className="nav-links">
             <Link to="/" className="nav-link">Home</Link>
             <Link to="/dev-status" className="nav-link">Dev Status</Link>

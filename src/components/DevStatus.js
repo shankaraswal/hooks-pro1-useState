@@ -7,7 +7,7 @@ const DevStatus = () => {
     <div className="dev-status-container">
       <div className="status-header">
         <h1>🚀 Development Status</h1>
-        <p>Comprehensive overview of the React-State-Evolution laboratory - tracking our journey from traditional React patterns to modern hooks-based architecture.</p>
+        <p>Comprehensive overview of the ReactHooks-Lab laboratory - tracking our journey from traditional React patterns to modern hooks-based architecture.</p>
       </div>
 
       <div className="status-grid">
@@ -15,7 +15,7 @@ const DevStatus = () => {
         <div className="status-card">
           <h3>📋 Project Overview</h3>
           <p>
-            <strong>React-State-Evolution</strong> is a specialized React POC designed to demonstrate the evolution of state management.
+            <strong>ReactHooks-Lab</strong> is a specialized React POC designed to demonstrate the evolution of state management.
             This educational laboratory provides side-by-side comparisons between Class-based components and modern
             Functional components with React Hooks, serving as a practical reference for developers mastering modern React patterns.
           </p>

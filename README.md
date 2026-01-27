@@ -1,4 +1,4 @@
-# React-State-Evolution: Custom Hooks POC
+# ReactHooks-Lab: Custom Hooks POC
 
 A comprehensive React application demonstrating the evolution from Class-based components to modern Functional Components using React Hooks. This laboratory serves as a practical educational resource for understanding state management patterns and the power of custom hooks in React development.
 
@@ -33,7 +33,7 @@ graph TD
 
 ### Directory Structure
 ```text
-react-state-evolution/
+reacthooks-lab/
 ├── public/                  # Static assets
 │   ├── index.html          # HTML template
 │   ├── favicon.ico         # App icon
@@ -81,7 +81,7 @@ react-state-evolution/
 1. **Clone the repository**:
    ```bash
    git clone <repository-url>
-   cd react-state-evolution
+   cd reacthooks-lab
    ```
 
 2. **Install dependencies**:

@@ -188,7 +188,13 @@ const DevStatus = () => {
       <div className="quick-tiles">
         <Link to="/" className="tile">🏠 Counter Demo</Link>
         <a href="https://github.com" target="_blank" rel="noopener noreferrer" className="tile">💻 View Source</a>
-        <a href="#" onClick={(e) => e.preventDefault()} className="tile">📚 Documentation</a>
+        <button
+          className="tile"
+          onClick={() => alert('Documentation coming soon!')}
+          style={{ border: 'none', cursor: 'pointer' }}
+        >
+          📚 Documentation
+        </button>
       </div>
     </div>
   );

@@ -22,15 +22,17 @@ class Counter extends Component {
 
   render() {
     return (
-      <div>
+      <div className="counter-card">
         <h1>Class Based Counter</h1>
         <h2>{this.state.count}</h2>
-        <button onClick={this.increment} type="button">
-          Plus
-        </button>
-        <button onClick={this.decrement} type="button">
-          Minus
-        </button>
+        <div className="button-group">
+          <button onClick={this.increment} type="button">
+            Plus
+          </button>
+          <button onClick={this.decrement} className="minus" type="button">
+            Minus
+          </button>
+        </div>
       </div>
     );
   }
